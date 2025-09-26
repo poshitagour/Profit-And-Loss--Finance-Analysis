@@ -1,6 +1,8 @@
 # **Finance-Analysis**
 
 Finance Analytics Report for AtliQ Hardware
+
+
 🚀 Introduction
 
 AtliQ: Redefining Consumer Hardware Accessibility
